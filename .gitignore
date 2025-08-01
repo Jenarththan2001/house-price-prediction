@@ -1,0 +1,13 @@
+# Dataset (download from Kaggle), model outputs and large media
+*.csv
+*.zip
+videos/
+*.mp4
+# Local-only material
+docs-private/
+# Python / notebooks
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.DS_Store
+Thumbs.db
